@@ -1,4 +1,3 @@
-[Uploading README.md…]()
 # Research-Licence
 
 科研项目的持续记录 skill：**新课题启动时提醒，任务前读记录，重要工作后更新，实验结论可追溯。**
@@ -61,11 +60,12 @@ skill 默认保留自动发现。它被加载时会识别新课题并提醒一�
 ## 目录
 
 ```text
-Research-Licence/
+SCI-Research-licence/
 ├── README.md
 ├── PROMPT.md
 ├── GITHUB.md
 ├── .gitignore
+├── LICENSE
 └── skills/research-licence/
     ├── SKILL.md
     ├── agents/openai.yaml
@@ -82,4 +82,4 @@ Research-Licence/
 
 发行时使用 `skill-creator` 的 `quick_validate.py` 检查技能格式，并检查资源链接和模板覆盖范围。格式通过不等于已在所有科研场景做过行为验证。
 
-本地创建不等于已发布到 GitHub。开源许可证尚未指定；`Research-Licence` 是名称，不是许可证授权声明。
+仓库：[JeromeLiu06/SCI-Research-licence](https://github.com/JeromeLiu06/SCI-Research-licence)。本项目采用 [MIT License](LICENSE)；`Research-Licence` 为 skill 显示名称。

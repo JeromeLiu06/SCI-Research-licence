@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research-Licence"
+  short_description: "科研课题持续记录：任务前阅读、工作后更新与实验全流程证据追溯"
+  default_prompt: "使用 $research-licence，为当前科研课题建立或更新研究记录，并核对实验依据。"
+policy:
+  allow_implicit_invocation: true
